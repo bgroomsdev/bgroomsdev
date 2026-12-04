@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Braden</h1>
 <h3 align="center">A passionate frontend developer from Texas</h3>
 
-- 🔭 I’ve just recently finished working on [NewsExplorer](https://bgroomsdev.github.io/se_project_news-explorer/), a project from my bootcamp TripleTen.
+- 🔭 I’ve just recently finished working on [NewsExplorer](https://newsexplorer.okzk.com), a project from my bootcamp TripleTen.
 
 - 🌱 I’m currently learning **React** with the help of my tutors and fellow peers.
 
