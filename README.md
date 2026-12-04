@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Braden</h1>
-<h3 align="center">A passionate frontend developer from Texas</h3>
+<h3 align="center">A passionate Full-Stack Dev from Texas</h3>
 
 - 🔭 I’ve just recently finished working on [NewsExplorer](https://newsexplorer.okzk.com), a project from my bootcamp TripleTen.
 
